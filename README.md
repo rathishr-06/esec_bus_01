@@ -135,7 +135,7 @@ const baseUrl = "http://<your-ip>:5000/api/";
 ---
 
 ## 👨‍💻 Author
-CODE INHALERS - 
+CODE INHALERS - An Upgrowing tech .env
 
 ---
 
